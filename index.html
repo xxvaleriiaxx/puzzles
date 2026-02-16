@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Картиночный пазл</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div class="game-wrapper">
+    <div class="panel">
+        <div class="stats">
+            <span id="scoreDisplay">0</span>
+            <span id="timerDisplay">00:00</span>
+        </div>
+        <div class="controls">
+            <select id="difficulty">
+                <option value="3">3x3</option>
+                <option value="4" selected>4x4</option>
+                <option value="5">5x5</option>
+            </select>
+            <button id="newGameBtn">Новая</button>
+            <button id="hintBtn">Подсказка</button>
+        </div>
+    </div>
+    <div class="board">
+        <div class="grid-container" id="gridContainer">
+            <div class="grid" id="grid"></div>
+            <div class="pieces-layer" id="piecesLayer"></div>
+        </div>
+    </div>
+    <div style="display: flex; gap: 10px; justify-content: center;">
+        <button id="timeRaceBtn">🏁 Гонка (2 мин)</button>
+        <button id="saveBtn">💾 Сохранить</button>
+        <button id="loadBtn">📂 Загрузить</button>
+    </div>
+</div>
+
+<script src="./js/script.js"></script>
+</body>
+</html>
